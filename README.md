@@ -9,3 +9,5 @@ Es wird nie garantiert dass dieses Programm legal
 oder rechtlich konform mit deutschen oder
 internationalen Buchhaltungs- und Finanzgesetzen
 ist.
+
+Und schlussendlich noch ein Dankeschoen an Luca Pacioli fuer die Erfindung der doppelten Buchfuehrung. Es ist ein elegantes mathematisches System, dass dem ein oder anderem auch Spasz macht. Es hat seinen Grund weshalb sein System der Buchfuehrung seit ueber 500 Jahren stand gehalten hat. Danke fuer diese Berreichung.
